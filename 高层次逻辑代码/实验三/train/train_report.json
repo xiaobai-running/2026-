@@ -1,0 +1,22 @@
+{
+  "float_acc": 0.9674,
+  "fixed_acc": 0.967,
+  "p1": 7,
+  "p2": 5,
+  "s1": 9,
+  "s2": 5,
+  "qh": 6,
+  "hmax": 1091,
+  "hidden": 32,
+  "w1_range": [
+    -116,
+    88
+  ],
+  "w2_range": [
+    -66,
+    30
+  ],
+  "fixed_acc_wrong_order": 0.966,
+  "fixed_acc_note": "fixed_eval 原先把运算顺序写成 relu(t)+b1q，与 mnist_nn.cpp 的 relu(t+b1q) 不一致；已修正，并以 check_fixed.py 从 weights.h 独立重放交叉验证，9670/10000 与 HLS C 仿真逐格一致",
+  "fixed_loss_pt": 0.04
+}
